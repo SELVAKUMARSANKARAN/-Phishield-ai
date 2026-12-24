@@ -1,0 +1,53 @@
+test_ai_negative_note (test_engine.EngineTests.test_ai_negative_note) ... ok
+test_ai_toggle (test_engine.EngineTests.test_ai_toggle) ... ok
+test_ai_unseen_names (test_engine.EngineTests.test_ai_unseen_names) ... ok
+test_catalog (test_engine.EngineTests.test_catalog) ... ok
+test_field_context_camelcase (test_engine.EngineTests.test_field_context_camelcase) ... ok
+test_field_context_date (test_engine.EngineTests.test_field_context_date) ... ok
+test_full_batch (test_engine.EngineTests.test_full_batch) ... ok
+test_invalid_synthetic_count (test_engine.EngineTests.test_invalid_synthetic_count) ... ok
+test_keyed_pseudonyms_stable_per_scan (test_engine.EngineTests.test_keyed_pseudonyms_stable_per_scan) ... ok
+test_mask (test_engine.EngineTests.test_mask) ... ok
+test_misplaced_email_detected (test_engine.EngineTests.test_misplaced_email_detected) ... ok
+test_missing_values (test_engine.EngineTests.test_missing_values) ... ok
+test_no_finding (test_engine.EngineTests.test_no_finding) ... ok
+test_no_sensitive_values_in_findings (test_engine.EngineTests.test_no_sensitive_values_in_findings) ... ok
+test_overlap (test_engine.EngineTests.test_overlap) ... ok
+test_patterns_in_notes (test_engine.EngineTests.test_patterns_in_notes) ... ok
+test_provider_npi_retained_not_misclassified_as_phone (test_engine.EngineTests.test_provider_npi_retained_not_misclassified_as_phone) ... ok
+test_random_key_changes_between_scans (test_engine.EngineTests.test_random_key_changes_between_scans) ... ok
+test_redact (test_engine.EngineTests.test_redact) ... ok
+test_scenario_filter (test_engine.EngineTests.test_scenario_filter) ... ok
+test_synthetic_reproducibility (test_engine.EngineTests.test_synthetic_reproducibility) ... ok
+test_unknown_mode (test_engine.EngineTests.test_unknown_mode) ... ok
+test_csv_roundtrip (test_engine.InputTests.test_csv_roundtrip) ... ok
+test_export_formula_neutralization (test_engine.InputTests.test_export_formula_neutralization) ... ok
+test_json_flat (test_engine.InputTests.test_json_flat) ... ok
+test_reject_invalid_encoding (test_engine.InputTests.test_reject_invalid_encoding) ... ok
+test_reject_large_cell (test_engine.InputTests.test_reject_large_cell) ... ok
+test_reject_large_row_count (test_engine.InputTests.test_reject_large_row_count) ... ok
+test_reject_malformed_csv (test_engine.InputTests.test_reject_malformed_csv) ... ok
+test_reject_nested (test_engine.InputTests.test_reject_nested) ... ok
+test_reject_oversize (test_engine.InputTests.test_reject_oversize) ... ok
+test_text (test_engine.InputTests.test_text) ... ok
+test_clear (test_ui.InterfaceTests.test_clear) ... 2026-12-24 11:57:34.445 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_default_dashboard (test_ui.InterfaceTests.test_default_dashboard) ... 2026-12-24 11:57:35.252 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_original_synthetic_comparison (test_ui.InterfaceTests.test_original_synthetic_comparison) ... 2026-12-24 11:57:35.559 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_paste_confirmation_and_ai (test_ui.InterfaceTests.test_paste_confirmation_and_ai) ... 2026-12-24 11:57:35.921 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_redaction_and_scenario (test_ui.InterfaceTests.test_redaction_and_scenario) ... 2026-12-24 11:57:36.351 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_upload_csv_and_redact (test_ui.InterfaceTests.test_upload_csv_and_redact) ... 2026-12-24 11:57:36.665 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_upload_invalid_json (test_ui.InterfaceTests.test_upload_invalid_json) ... 2026-12-24 11:57:37.205 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_upload_json_and_pseudonyms (test_ui.InterfaceTests.test_upload_json_and_pseudonyms) ... 2026-12-24 11:57:37.659 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 4.565s
+
+OK

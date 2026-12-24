@@ -1,0 +1,14 @@
+
+[
+  {
+    "member_id": "MEM100234",
+    "member_name": "John Sample",
+    "date_of_birth": "1980-05-12",
+    "ssn": "000-12-3456",
+    "phone": "202-555-0142",
+    "email": "john@example.com",
+    "claim_id": "CLM987654",
+    "diagnosis": "Type 2 Diabetes",
+    "claim_amount": 2500
+  }
+]

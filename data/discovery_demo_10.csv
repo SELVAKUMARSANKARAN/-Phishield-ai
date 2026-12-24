@@ -1,0 +1,156 @@
+﻿row,field,entity,classification,method,model_score,start,end,action,status
+1,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,15,redact,Transformed
+1,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+1,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+1,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+1,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+1,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,29,redact,Transformed
+1,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+1,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+1,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+1,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+1,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+1,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,15,redact,Transformed
+1,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+1,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.996,8,23,redact,Transformed
+1,clinical_note,CLINICAL,Clinical / sensitive,Pattern / rule,,32,39,redact,Transformed
+1,clinical_note,EMAIL,Identifier / potential PHI or PII,Pattern / rule,,49,78,redact,Transformed
+2,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,15,redact,Transformed
+2,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+2,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+2,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+2,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+2,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,29,redact,Transformed
+2,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+2,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+2,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+2,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+2,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+2,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,8,redact,Transformed
+2,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+2,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.999,7,22,redact,Transformed
+2,clinical_note,CLAIM_ID,Identifier / potential PHI or PII,Pattern / rule,,53,64,redact,Transformed
+2,clinical_note,PHONE,Identifier / potential PHI or PII,Pattern / rule,,72,84,redact,Transformed
+3,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,14,redact,Transformed
+3,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+3,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+3,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+3,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+3,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,28,redact,Transformed
+3,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+3,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+3,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+3,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+3,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+3,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,15,redact,Transformed
+3,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+3,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.996,11,25,redact,Transformed
+3,clinical_note,AUTH_ID,Identifier / potential PHI or PII,Pattern / rule,,46,57,redact,Transformed
+3,clinical_note,PHONE,Identifier / potential PHI or PII,Pattern / rule,,74,86,redact,Transformed
+4,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+4,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+4,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+4,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+4,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+4,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,26,redact,Transformed
+4,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+4,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+4,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+4,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+4,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+4,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,15,redact,Transformed
+4,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+4,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.99,20,32,redact,Transformed
+4,clinical_note,MRN,Identifier / potential PHI or PII,Pattern / rule,,58,69,redact,Transformed
+5,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,17,redact,Transformed
+5,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+5,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+5,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+5,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+5,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,31,redact,Transformed
+5,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+5,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+5,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+5,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+5,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+5,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,12,redact,Transformed
+5,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+5,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.996,27,44,redact,Transformed
+6,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,14,redact,Transformed
+6,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+6,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+6,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+6,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+6,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,28,redact,Transformed
+6,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+6,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+6,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+6,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+6,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+6,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,15,redact,Transformed
+6,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+6,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.997,27,41,redact,Transformed
+6,clinical_note,DATE,Identifier / potential PHI or PII,Pattern / rule,,69,79,redact,Transformed
+7,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,14,redact,Transformed
+7,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+7,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+7,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+7,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+7,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,28,redact,Transformed
+7,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+7,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+7,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+7,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+7,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+7,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,15,redact,Transformed
+7,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+7,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.996,8,22,redact,Transformed
+7,clinical_note,CLINICAL,Clinical / sensitive,Pattern / rule,,31,38,redact,Transformed
+7,clinical_note,EMAIL,Identifier / potential PHI or PII,Pattern / rule,,48,76,redact,Transformed
+8,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+8,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+8,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+8,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+8,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+8,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,26,redact,Transformed
+8,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+8,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+8,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+8,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+8,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+8,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,15,redact,Transformed
+8,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+8,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.996,7,19,redact,Transformed
+8,clinical_note,CLAIM_ID,Identifier / potential PHI or PII,Pattern / rule,,50,61,redact,Transformed
+8,clinical_note,PHONE,Identifier / potential PHI or PII,Pattern / rule,,69,81,redact,Transformed
+9,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,18,redact,Transformed
+9,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+9,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+9,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+9,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+9,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,32,redact,Transformed
+9,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,38,redact,Transformed
+9,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+9,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+9,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+9,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+9,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,8,redact,Transformed
+9,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+9,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.997,11,29,redact,Transformed
+9,clinical_note,AUTH_ID,Identifier / potential PHI or PII,Pattern / rule,,50,61,redact,Transformed
+9,clinical_note,PHONE,Identifier / potential PHI or PII,Pattern / rule,,78,90,redact,Transformed
+10,member_name,PERSON,Identifier / potential PHI or PII,Field context / rule,,0,13,redact,Transformed
+10,member_id,MEMBER_ID,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+10,date_of_birth,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+10,ssn,SSN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+10,phone,PHONE,Identifier / potential PHI or PII,Field context / rule,,0,12,redact,Transformed
+10,email,EMAIL,Identifier / potential PHI or PII,Field context / rule,,0,28,redact,Transformed
+10,address,ADDRESS,Identifier / potential PHI or PII,Field context / rule,,0,39,redact,Transformed
+10,claim_id,CLAIM_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+10,authorization_id,AUTH_ID,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+10,medical_record_number,MRN,Identifier / potential PHI or PII,Field context / rule,,0,11,redact,Transformed
+10,service_date,DATE,Identifier / potential PHI or PII,Field context / rule,,0,10,redact,Transformed
+10,diagnosis,CLINICAL,Clinical / sensitive,Field context / rule,,0,15,redact,Transformed
+10,claim_amount,FINANCIAL,Financial / sensitive,Field context / rule,,0,7,redact,Transformed
+10,clinical_note,PERSON,Identifier / potential PHI or PII,AI / trained NLP,0.996,20,33,redact,Transformed
+10,clinical_note,MRN,Identifier / potential PHI or PII,Pattern / rule,,59,70,redact,Transformed

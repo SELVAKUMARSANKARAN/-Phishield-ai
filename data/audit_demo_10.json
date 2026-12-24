@@ -1,0 +1,31 @@
+{
+  "records": 10,
+  "fields": 20,
+  "findings": 155,
+  "affected_records": 10,
+  "affected_cells": 140,
+  "transformed": 155,
+  "unchanged": 0,
+  "by_entity": {
+    "PERSON": 20,
+    "MEMBER_ID": 10,
+    "DATE": 21,
+    "SSN": 10,
+    "PHONE": 14,
+    "EMAIL": 12,
+    "ADDRESS": 10,
+    "CLAIM_ID": 12,
+    "AUTH_ID": 12,
+    "MRN": 12,
+    "CLINICAL": 12,
+    "FINANCIAL": 10
+  },
+  "by_method": {
+    "Field context / rule": 130,
+    "AI / trained NLP": 10,
+    "Pattern / rule": 15
+  },
+  "mode": "redact",
+  "ai_enabled": true,
+  "timestamp_utc": "2026-12-24T11:59:02+00:00"
+}

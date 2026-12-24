@@ -1,0 +1,168 @@
+{
+  "warning": "Small developer-curated fictional stress check. Some contexts informed development; not an independent benchmark or estimate of production performance.",
+  "name_detection": {
+    "notes": 14,
+    "positive_names": 11,
+    "tp_exact_spans": 8,
+    "fp_exact_spans": 0,
+    "fn_exact_spans": 3,
+    "precision": 1.0,
+    "recall": 0.7272727272727273,
+    "f1": 0.8421052631578948,
+    "cases": [
+      {
+        "synthetic_note": "In a call, patient Elena Rivera discussed coverage.",
+        "expected": [
+          "Elena Rivera"
+        ],
+        "predicted": [
+          "Elena Rivera"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Spoke with Priya Sharma regarding the plan.",
+        "expected": [
+          "Priya Sharma"
+        ],
+        "predicted": [
+          "Priya Sharma"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Member Lucas Bennett reported a billing concern.",
+        "expected": [
+          "Lucas Bennett"
+        ],
+        "predicted": [
+          "Lucas Bennett"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Care coordinator contacted Noor Ali by telephone.",
+        "expected": [
+          "Noor Ali"
+        ],
+        "predicted": [
+          "Noor Ali"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Reviewed documentation for Amara Okafor.",
+        "expected": [
+          "Amara Okafor"
+        ],
+        "predicted": [
+          "Amara Okafor"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "The beneficiary Ethan Moore needs assistance.",
+        "expected": [
+          "Ethan Moore"
+        ],
+        "predicted": [
+          "Ethan Moore"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "No contact could be made with Sofia Chen.",
+        "expected": [
+          "Sofia Chen"
+        ],
+        "predicted": [
+          "Sofia Chen"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "The patient is Mateo Garcia.",
+        "expected": [
+          "Mateo Garcia"
+        ],
+        "predicted": [
+          "Mateo Garcia"
+        ],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Kiran Desai submitted a claim.",
+        "expected": [
+          "Kiran Desai"
+        ],
+        "predicted": [],
+        "exact_match": false
+      },
+      {
+        "synthetic_note": "Patient reports fatigue and headache.",
+        "expected": [],
+        "predicted": [],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Authorization is pending with the care team.",
+        "expected": [],
+        "predicted": [],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Reviewed medical documentation for asthma.",
+        "expected": [],
+        "predicted": [],
+        "exact_match": true
+      },
+      {
+        "synthetic_note": "Member hana kim reported a concern.",
+        "expected": [
+          "hana kim"
+        ],
+        "predicted": [],
+        "exact_match": false
+      },
+      {
+        "synthetic_note": "The caller was A.J. Ross.",
+        "expected": [
+          "A.J. Ross"
+        ],
+        "predicted": [],
+        "exact_match": false
+      }
+    ]
+  },
+  "synthetic_batch": {
+    "records": 1000,
+    "fields": 20,
+    "findings": 15451,
+    "affected_records": 1000,
+    "affected_cells": 14000,
+    "transformed": 15451,
+    "unchanged": 0,
+    "by_entity": {
+      "PERSON": 2000,
+      "MEMBER_ID": 1000,
+      "DATE": 2166,
+      "SSN": 1000,
+      "PHONE": 1334,
+      "EMAIL": 1167,
+      "ADDRESS": 1000,
+      "CLAIM_ID": 1167,
+      "AUTH_ID": 1167,
+      "MRN": 1167,
+      "CLINICAL": 1283,
+      "FINANCIAL": 1000
+    },
+    "by_method": {
+      "Field context / rule": 13000,
+      "AI / trained NLP": 1000,
+      "Pattern / rule": 1451
+    },
+    "mode": "redact",
+    "ai_enabled": true,
+    "timestamp_utc": "2026-12-24T11:57:32+00:00"
+  }
+}
